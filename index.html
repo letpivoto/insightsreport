@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNLEASH America 2026 — Principais Insights | Letícia Pivoto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f1115;
+    --ink-2: #1a1d24;
+    --ink-soft: #3a3f4a;
+    --surface: #fafaf7;
+    --surface-2: #f1efe9;
+    --surface-3: #e6e3d9;
+    --rule: #dcd8cc;
+    --muted: #6b7280;
+    --orange: #ff5a1f;
+    --orange-deep: #e03e0a;
+    --orange-soft: #fff1ea;
+    --amber: #f59e0b;
+    --coral: #ff7849;
+    --serif: "Instrument Serif", Georgia, serif;
+    --sans: "Geist", -apple-system, sans-serif;
+    --mono: "Geist Mono", monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--surface);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 10% 0%, rgba(255, 90, 31, 0.05) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 90% 100%, rgba(255, 120, 73, 0.04) 0%, transparent 60%);
+    background-attachment: fixed;
+  }
+
+  ::selection { background: var(--orange); color: white; }
+
+  .shell {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: 100vh;
+  }
+
+  aside {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--ink);
+    color: rgba(255,255,255,0.7);
+    padding: 2.5rem 1.75rem 2rem;
+    border-right: 1px solid rgba(255,255,255,0.06);
+  }
+
+  aside::-webkit-scrollbar { width: 4px; }
+  aside::-webkit-scrollbar-track { background: transparent; }
+  aside::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 2px; }
+
+  .brand {
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    margin-bottom: 0.4rem;
+    color: white;
+    font-family: var(--serif);
+    font-style: italic;
+  }
+  .brand .net { font-weight: 300; color: #ffffff; }
+  .brand .lex { font-weight: 500; color: #ffffff; }
+  .brand .dot {
+    width: 6px;
+    height: 6px;
+    background: #ffffff;
+    border-radius: 50%;
+    margin-left: 0.15rem;
+    align-self: flex-end;
+    margin-bottom: 0.5rem;
+  }
+
+  .brand-sub {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 2.75rem;
+  }
+
+  nav .nav-label {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    margin: 1.75rem 0 0.9rem;
+    display: block;
+  }
+  nav .nav-label:first-child { margin-top: 0; }
+
+  nav a {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.55rem 0;
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 0.83rem;
+    line-height: 1.4;
+    transition: color 0.2s, transform 0.2s;
+    border-left: 2px solid transparent;
+    padding-left: 0.75rem;
+    margin-left: -0.75rem;
+  }
+  nav a:hover {
+    color: white;
+    transform: translateX(2px);
+  }
+  nav a.active {
+    color: white;
+    border-left-color: var(--orange);
+    font-weight: 500;
+  }
+  nav a.active .num { color: var(--orange); }
+
+  nav a .num {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.4);
+    font-weight: 400;
+    padding-top: 0.2rem;
+    flex-shrink: 0;
+    min-width: 1.4rem;
+    transition: color 0.2s;
+  }
+
+  .side-footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.6;
+  }
+  .side-footer strong { color: rgba(255,255,255,0.8); font-weight: 500; }
+
+  main {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 3rem;
+  }
+
+  .hero {
+    padding: 7rem 0 6rem;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--orange) 0%, var(--coral) 40%, var(--amber) 100%);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(255,90,31,0.08) 0%, transparent 60%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hero .container { position: relative; z-index: 1; }
+
+  .kicker {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 1.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.9rem;
+    background: var(--orange-soft);
+    border-radius: 100px;
+    border: 1px solid rgba(255,90,31,0.2);
+  }
+  .kicker::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: var(--orange);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(0.85); }
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.75rem, 6vw, 4.75rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+    font-weight: 400;
+    margin-bottom: 1.75rem;
+    color: var(--ink);
+  }
+  h1 em {
+    font-style: italic;
+    font-weight: 400;
+    background: linear-gradient(135deg, var(--orange) 0%, var(--coral) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-lead {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin-bottom: 3rem;
+    font-weight: 400;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule);
+  }
+  .meta-grid div { font-size: 0.82rem; }
+  .meta-grid .label {
+    font-family: var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-size: 0.62rem;
+    margin-bottom: 0.5rem;
+  }
+  .meta-grid .value {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    color: var(--ink);
+    font-weight: 400;
+  }
+
+  section.chapter {
+    padding: 5.5rem 0 4.5rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 2rem;
+    position: relative;
+  }
+
+  .chapter-num {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    color: var(--orange);
+    margin-bottom: 1.25rem;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .chapter-num::before {
+    content: "";
+    width: 1.5rem;
+    height: 1px;
+    background: var(--orange);
+  }
+
+  h2 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 400;
+    margin-bottom: 1.25rem;
+    max-width: 20ch;
+    color: var(--ink);
+  }
+
+  .speaker {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 3rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid var(--rule);
+    line-height: 1.55;
+  }
+  .speaker::before {
+    content: "→";
+    color: var(--orange);
+    margin-right: 0.5rem;
+    font-family: var(--sans);
+  }
+
+  h3 {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 2.75rem 0 1rem;
+    font-weight: 500;
+  }
+
+  p {
+    margin-bottom: 1.25rem;
+    color: var(--ink-soft);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  p strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .pull {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.75rem;
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 2.75rem 0;
+    padding: 0 0 0 1.75rem;
+    border-left: 3px solid var(--orange);
+    letter-spacing: -0.01em;
+    position: relative;
+  }
+  .pull::before {
+    content: "\201C";
+    position: absolute;
+    left: -0.5rem;
+    top: -1.5rem;
+    font-size: 4rem;
+    color: var(--orange);
+    opacity: 0.2;
+    font-family: var(--serif);
+    line-height: 1;
+  }
+
+  details.accordion {
+    border-top: 1px solid var(--rule);
+    transition: background 0.25s;
+  }
+  details.accordion:last-of-type {
+    border-bottom: 1px solid var(--rule);
+  }
+  details.accordion[open] {
+    background: linear-gradient(180deg, var(--orange-soft) 0%, transparent 100%);
+  }
+
+  details.accordion summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 1.4rem 0.5rem 1.4rem 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: var(--ink);
+    transition: color 0.2s;
+  }
+  details.accordion summary:hover { color: var(--orange-deep); }
+  details.accordion summary::-webkit-details-marker { display: none; }
+
+  details.accordion summary .acc-num {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--orange);
+    font-weight: 500;
+    flex-shrink: 0;
+    padding-top: 0.25rem;
+    min-width: 1.5rem;
+  }
+  details.accordion summary .acc-title {
+    flex: 1;
+    line-height: 1.4;
+  }
+  details.accordion summary .acc-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--surface-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    line-height: 1;
+    color: var(--ink-soft);
+    transition: all 0.3s;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+  details.accordion[open] summary .acc-icon {
+    transform: rotate(45deg);
+    background: var(--orange);
+    color: white;
+  }
+
+  details.accordion .acc-body {
+    padding: 0 0 1.75rem 2.5rem;
+    font-size: 0.97rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  details.accordion .acc-body p { font-size: 0.97rem; }
+  details.accordion .acc-body p:last-child { margin-bottom: 0; }
+
+  /* ===== MATERIAL EXTRA ===== */
+  .extra {
+    margin-top: 2rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--surface-2);
+    border-left: 2px solid var(--orange);
+    border-radius: 2px;
+  }
+  .extra-label {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+    font-weight: 500;
+  }
+  .extra a {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--rule);
+    transition: color 0.2s, padding-left 0.2s;
+  }
+  .extra a:last-child { border-bottom: none; }
+  .extra a:hover {
+    color: var(--orange-deep);
+    padding-left: 0.4rem;
+  }
+  .extra a::before {
+    content: "↗";
+    color: var(--orange);
+    margin-right: 0.5rem;
+    font-family: var(--sans);
+    display: inline-block;
+  }
+  .extra a span {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--muted);
+    display: block;
+    margin-top: 0.2rem;
+    margin-left: 1.4rem;
+    word-break: break-all;
+  }
+
+  /* ===== ÍNDICE ===== */
+  .index-list {
+    margin: 2.5rem 0 1rem;
+    counter-reset: idx;
+  }
+  .index-item {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr auto;
+    gap: 1.25rem;
+    align-items: baseline;
+    padding: 1.4rem 0;
+    border-top: 1px solid var(--rule);
+    text-decoration: none;
+    color: var(--ink);
+    transition: padding-left 0.25s, background 0.25s;
+    position: relative;
+  }
+  .index-item:last-child { border-bottom: 1px solid var(--rule); }
+  .index-item:hover {
+    padding-left: 0.75rem;
+    background: linear-gradient(90deg, var(--orange-soft) 0%, transparent 100%);
+  }
+  .index-item:hover .idx-arrow {
+    transform: translateX(4px);
+    color: var(--orange);
+  }
+  .index-item .idx-num {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--orange);
+    font-weight: 500;
+    padding-top: 0.4rem;
+  }
+  .index-item .idx-content {
+    min-width: 0;
+  }
+  .index-item .idx-source {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+    display: block;
+  }
+  .index-item .idx-title {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    line-height: 1.2;
+    color: var(--ink);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+  }
+  .index-item .idx-keywords {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .index-item .idx-keywords strong {
+    color: var(--orange-deep);
+    font-weight: 500;
+  }
+  .index-item .idx-arrow {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    color: var(--muted);
+    transition: transform 0.25s, color 0.25s;
+    padding-top: 0.5rem;
+  }
+
+  @media (max-width: 700px) {
+    .index-item { grid-template-columns: 2rem 1fr; gap: 0.75rem; }
+    .index-item .idx-arrow { display: none; }
+  }
+
+  .callout {
+    background: var(--ink);
+    color: rgba(255,255,255,0.85);
+    padding: 2rem 2rem 2rem 2.25rem;
+    margin: 2.5rem 0 0;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+  .callout::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, var(--orange) 0%, var(--coral) 100%);
+  }
+  .callout::after {
+    content: "";
+    position: absolute;
+    top: -30%;
+    right: -20%;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(255,90,31,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .callout-inner { position: relative; z-index: 1; }
+  .callout .callout-label {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+  }
+  .callout p {
+    color: rgba(255,255,255,0.88);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    line-height: 1.65;
+  }
+  .callout p em {
+    color: var(--coral);
+    font-style: italic;
+  }
+
+  .macro-grid {
+    display: grid;
+    gap: 0;
+    margin: 2.5rem 0;
+  }
+  .macro-card {
+    display: grid;
+    grid-template-columns: 4rem 1fr;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    border-top: 1px solid var(--rule);
+    transition: padding-left 0.3s;
+  }
+  .macro-card:hover {
+    padding-left: 1rem;
+  }
+  .macro-card:last-child { border-bottom: 1px solid var(--rule); }
+  .macro-card .macro-num {
+    font-family: var(--serif);
+    font-size: 2.5rem;
+    font-weight: 400;
+    font-style: italic;
+    background: linear-gradient(135deg, var(--orange) 0%, var(--coral) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    line-height: 1;
+  }
+  .macro-card h4 {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 0.6rem;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .macro-card h4 em {
+    font-style: italic;
+    color: var(--orange);
+  }
+  .macro-card p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    color: var(--ink-soft);
+    line-height: 1.65;
+  }
+
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.6);
+    padding: 5rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, var(--orange) 50%, transparent 100%);
+  }
+  footer p {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 0.75rem;
+  }
+  footer .footer-accent {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.3rem;
+    color: white;
+    margin-bottom: 1.5rem;
+  }
+  footer .footer-accent em {
+    background: linear-gradient(135deg, var(--orange) 0%, var(--coral) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-style: italic;
+  }
+  footer .footer-brand {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.1em;
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+    color: white;
+  }
+  footer .footer-brand .net { font-weight: 300; }
+  footer .footer-brand .lex { font-weight: 500; color: white; }
+
+  @media (max-width: 900px) {
+    .shell { grid-template-columns: 1fr; }
+    aside {
+      position: relative;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .container { padding: 0 1.5rem; }
+    .hero { padding: 4rem 0; }
+    .meta-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+    .pull { font-size: 1.4rem; padding-left: 1.25rem; }
+    .macro-card { grid-template-columns: 3rem 1fr; gap: 1rem; }
+    .macro-card .macro-num { font-size: 2rem; }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero > .container > * { animation: fadeUp 0.7s ease-out both; }
+  .hero .kicker { animation-delay: 0.05s; }
+  .hero h1 { animation-delay: 0.15s; }
+  .hero .hero-lead { animation-delay: 0.3s; }
+  .hero .meta-grid { animation-delay: 0.45s; }
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <aside>
+    <div class="brand">
+      Letícia <span class="lex">Pivoto</span>
+    </div>
+    <div class="brand-sub">UNLEASH America · Insights</div>
+
+    <nav>
+      <span class="nav-label">Abertura</span>
+      <a href="#hero"><span class="num">00</span>Visão geral</a>
+      <a href="#indice"><span class="num">☰</span>Índice das palestras</a>
+
+      <span class="nav-label">Palestras</span>
+      <a href="#p1"><span class="num">01</span>Edmondson — Learning Organization</a>
+      <a href="#p2"><span class="num">02</span>Hinssen — Never Normal</a>
+      <a href="#p3"><span class="num">03</span>Deloitte — Human Capital Trends</a>
+      <a href="#p4"><span class="num">04</span>Microsoft — Frontier Firm</a>
+      <a href="#p5"><span class="num">05</span>Alaee — Compensation Estratégico</a>
+      <a href="#p6"><span class="num">06</span>Mollick — Age of Real Work</a>
+      <a href="#p7"><span class="num">07</span>Bersin — AI & HR</a>
+      <a href="#p8"><span class="num">08</span>Microsoft — Future Unbound</a>
+      <a href="#p9"><span class="num">09</span>Welch — Hold, Hire or Restructure</a>
+    </nav>
+
+    <div class="side-footer">
+      <strong>Letícia Pivoto</strong><br>
+      People Manager<br>
+      Março · 2026
+    </div>
+  </aside>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="kicker">UNLEASH America · Las Vegas · 2026</div>
+        <h1>Principais insights<br>para uma nova era<br>do <em>trabalho</em>.</h1>
+        <p class="hero-lead">
+          Síntese editorial das nove palestras que mais chamaram atenção durante o UNLEASH America 2026. O evento desenhou uma agenda clara: orquestrar pessoas e agentes, tornar skills a linguagem comum do negócio, e transformar incerteza em vantagem competitiva.
+        </p>
+        <div class="meta-grid">
+          <div>
+            <div class="label">Palestras</div>
+            <div class="value">9 sessões selecionadas</div>
+          </div>
+          <div>
+            <div class="label">Evento</div>
+            <div class="value">Las Vegas · Abril 2026</div>
+          </div>
+          <div>
+            <div class="label">Leitura</div>
+            <div class="value">~ 25 minutos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="indice">
+      <div class="container">
+        <div class="chapter-num">Índice das palestras</div>
+        <h2>Nove sessões, nove provocações.</h2>
+        <p>Uma curadoria rápida para você navegar pelo conteúdo conforme seu interesse. Clique em qualquer palestra para ir direto à síntese completa.</p>
+
+        <div class="index-list">
+          <a href="#p1" class="index-item">
+            <span class="idx-num">01</span>
+            <div class="idx-content">
+              <span class="idx-source">Harvard Business School · Amy Edmondson</span>
+              <div class="idx-title">Unleashing Employees to Build a Learning Organization</div>
+              <div class="idx-keywords"><strong>Segurança psicológica</strong> · fracasso inteligente · EVP integrado · failure parties</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p2" class="index-item">
+            <span class="idx-num">02</span>
+            <div class="idx-content">
+              <span class="idx-source">nexxworks · Peter Hinssen</span>
+              <div class="idx-title">The Uncertainty Principle: Leading in the Never Normal</div>
+              <div class="idx-keywords"><strong>Never Normal</strong> · yesterwork · S-curves · adaptabilidade radical</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p3" class="index-item">
+            <span class="idx-num">03</span>
+            <div class="idx-content">
+              <span class="idx-source">Deloitte · Global Human Capital Trends 2026</span>
+              <div class="idx-title">From Tensions to Tipping Points: Choosing the Human Advantage</div>
+              <div class="idx-keywords"><strong>Human advantage</strong> · compressão da curva S · velocidade como métrica · tipping points</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p4" class="index-item">
+            <span class="idx-num">04</span>
+            <div class="idx-content">
+              <span class="idx-source">Microsoft · Magdy Karam, CLO</span>
+              <div class="idx-title">Becoming a Frontier Firm: Empowering AI Adoption Through Skills</div>
+              <div class="idx-keywords"><strong>Frontier Firm</strong> · 4 camadas de skills · Enrich, Reshape, Reimagine, Build · Responsible AI</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p5" class="index-item">
+            <span class="idx-num">05</span>
+            <div class="idx-content">
+              <span class="idx-source">Deel · Nadia Alaee</span>
+              <div class="idx-title">Compensation: From Spreadsheet Operator to Strategic Advisor</div>
+              <div class="idx-keywords"><strong>Comp estratégico</strong> · fully loaded cost · parceria com Finanças · transparência salarial</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p6" class="index-item">
+            <span class="idx-num">06</span>
+            <div class="idx-content">
+              <span class="idx-source">Wharton School · Ethan Mollick</span>
+              <div class="idx-title">The Age of Real Work: When AI Becomes Your Colleague</div>
+              <div class="idx-keywords"><strong>Outcome vs. Process</strong> · radical experiments · mini-Lab · discernimento como competência</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p7" class="index-item">
+            <span class="idx-num">07</span>
+            <div class="idx-content">
+              <span class="idx-source">The Josh Bersin Company · Josh Bersin</span>
+              <div class="idx-title">The Disruption Never Stops: How AI is Radically Transforming HR</div>
+              <div class="idx-keywords"><strong>Superworker</strong> · Incredible Shrinking Companies · 4 estágios · orquestra de agentes</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p8" class="index-item">
+            <span class="idx-num">08</span>
+            <div class="idx-content">
+              <span class="idx-source">Microsoft · Case Study Interno</span>
+              <div class="idx-title">Future Unbound: Frontier Functions for Human + Agent Impact</div>
+              <div class="idx-keywords"><strong>Personas, workflows, incubação</strong> · novos papéis · medição multi-nível · documentação dinâmica</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+
+          <a href="#p9" class="index-item">
+            <span class="idx-num">09</span>
+            <div class="idx-content">
+              <span class="idx-source">BambooHR · Brandon Welch</span>
+              <div class="idx-title">Hold, Hire or Restructure? TA na Era da IA</div>
+              <div class="idx-keywords"><strong>Matriz 2×2</strong> · AI Fit Test · 90-day plan · três movimentos de TA</div>
+            </div>
+            <span class="idx-arrow">→</span>
+          </a>
+        </div>
+
+    <section class="chapter" id="p1">
+      <div class="container">
+        <div class="chapter-num">01 · Keynote</div>
+        <h2>Unleashing Employees to Build a Learning Organization</h2>
+        <div class="speaker">Amy C. Edmondson — Novartis Professor of Leadership and Management, Harvard Business School</div>
+
+        <h3>Contexto</h3>
+        <p>Num mundo em que a estabilidade deixou de ser o cenário-base, Edmondson argumenta que o desempenho de alto nível não pode mais ser construído sobre métricas de engajamento genéricas ou sobre o medo silencioso que impede as pessoas de falarem. A resposta gira em torno de dois conceitos: <strong>segurança psicológica</strong> e <strong>fracasso inteligente</strong>. Num contexto em que a IA reescreve processos com velocidade desconcertante, esses conceitos deixam de ser virtudes comportamentais para se tornarem infraestrutura crítica de performance.</p>
+
+        <p class="pull">Excelência hoje não significa ausência de erros — é a capacidade de capturar e corrigir erros o tempo todo.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">Reenquadramento da excelência em um mundo incerto</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Excelência, hoje, não significa ausência de erros, e sim a capacidade de capturar e corrigir erros o tempo todo, de se dispor a experimentar. Isso exige segurança psicológica como condição inegociável: sem ela, as pessoas escondem problemas em vez de resolvê-los, e a organização acumula dívida operacional invisível até que algo quebre publicamente.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">A distinção crítica entre falha e erro</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Uma <strong>falha</strong> é qualquer resultado que desvia de um objetivo desejado; um <strong>erro</strong> é um desvio involuntário de conhecimento, regras ou procedimentos já existentes. A confusão entre essas duas categorias é a principal razão pela qual as empresas tratam todo fracasso como algo a ser punido — e, ao fazê-lo, inibem justamente o tipo de fracasso que as faria avançar.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">Os "quatro atributos e meio" do fracasso inteligente</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Um fracasso inteligente: (1) acontece em território novo; (2) busca uma oportunidade crível de avançar em direção a um objetivo; (3) é informado pelo conhecimento disponível — guiado por hipóteses; (4) não é maior do que o necessário para gerar novo aprendizado. O "meio" atributo é a exigência de que as lições sejam identificadas, compartilhadas e usadas.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">Playbook: Set the Stage, Invite Exploration, Respond & Reinforce</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Set the Stage:</strong> enquadrar um propósito inspirador e chamar atenção para o contexto.</p>
+            <p><strong>Invite Exploration:</strong> fazer boas perguntas, distinguir falha inteligente de trabalho mal feito, criar espaço para experimentos.</p>
+            <p><strong>Respond & Reinforce:</strong> compartilhar amplamente notícias sobre todas as falhas, recompensar quem segue em frente, apreciar a coragem de falar abertamente. A prática da "Failure Party", usada na Eli Lilly, é o exemplo mais vívido: um ritual que celebra o trabalho feito, garante o compartilhamento das lições e dá encerramento emocional ao time.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">O Integrated Employee Value Proposition: quatro quadrantes</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Material Offerings:</strong> compensação, espaço, flexibilidade, perks. A camada mais visível — e a única com preço de mercado claro. Por isso é a mais facilmente replicada. Competir só por aqui é insustentável.</p>
+            <p><strong>Growth & Development:</strong> ajudar colaboradores a ganharem novas habilidades. Parece transferência de valor para o colaborador contra o empregador, mas é o oposto: quanto mais você investe em torná-los empregáveis em outros lugares, menos eles querem ir.</p>
+            <p><strong>Connection & Community:</strong> senso de pertencimento. O componente mais subestimado pelos próprios colaboradores em pesquisas — mas frequentemente o que mais pesa na decisão de ficar ou sair. As pessoas não largam empregos; largam pessoas.</p>
+            <p><strong>Meaning & Purpose:</strong> a sensação concreta de que o que se faz importa. Em B2B enterprise isso é particularmente delicado: contratos enterprise não geram narrativa heroica como produtos B2C. O trabalho é tornar essa conexão visível.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">06</span><span class="acc-title">Os tradeoffs ocultos do iEVP</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Curto vs. longo prazo:</strong> o curto prazo retém atenção; o longo retém pessoas. Empresas que obsessivamente otimizam a camada material acabam com NPS alto na lua de mel e turnover crescente depois do segundo ano.</p>
+            <p><strong>Facilmente imitável vs. difícil de imitar:</strong> ofertas materiais são commodities; cultura, vínculos e propósito levam anos para serem construídos e não podem ser comprados em uma rodada de funding.</p>
+            <p><strong>O que as pessoas pedem vs. o que precisam:</strong> se você só dá o que pedem, reforça a transação; se só dá o que acha que precisam, é paternalista. É conversa contínua, não decisão única.</p>
+            <p><strong>Individualização vs. coerência sistêmica:</strong> quanto mais você customiza para personas, mais corrói o "estamos todos no mesmo barco". A Spotify chama isso de "Controlled Chaos" — um paradoxo a ser navegado, não resolvido.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Fazer diagnóstico explícito dos quatro quadrantes como exercício de <em>design</em>, não de clima. Incluir o framework na estratégia de People, explicitando onde queremos estar em 12 meses — e o que será sacrificado em outro quadrante para chegar lá. Treinar líderes de primeira linha para conduzirem conversas usando essa linguagem.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p2">
+      <div class="container">
+        <div class="chapter-num">02 · Main Stage</div>
+        <h2>The Uncertainty Principle: Leading in the Never Normal</h2>
+        <div class="speaker">Peter Hinssen — Autor, empreendedor em série, parceiro da nexxworks. Conferencista em London Business School e MIT Sloan</div>
+
+        <h3>Contexto</h3>
+        <p>A tese: já não vivemos num mundo que muda a cada poucos anos — vivemos num mundo que muda a cada poucas semanas. Esse é o "Never Normal": uma realidade de disrupção implacável, inovação radical e mudanças sísmicas. A pergunta deixa de ser "quando voltaremos ao normal?" e passa a ser "como construímos uma organização que tira força da instabilidade?"</p>
+
+        <p class="pull">Se um líder não "mata" pelo menos um relatório ou reunião obsoleta por trimestre, o yesterwork vai silenciosamente devorar a capacidade de mudança da empresa.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">A aceleração não-linear dos choques</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Sistemas de planejamento desenhados para um mundo "normal" — ciclos orçamentários anuais, revisões trimestrais, plano estratégico de cinco anos — perderam resolução temporal. Organizações que insistem nesse ritmo simplesmente não capturam a realidade com a velocidade necessária.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">S-curves cada vez mais curtas</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Disrupções forçam saltos entre curvas S cada vez mais curtas. Ignorar o momento certo de saltar significa ser atropelado. A tarefa da liderança é antecipar o ponto de inflexão e construir capacidade de reinvenção <em>antes</em> que a curva antiga se esgote, não depois.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">Yesterwork: "the silent killer"</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>O trabalho de ontem que continua consumindo a capacidade da organização sem gerar valor: relatórios legados, rituais burocráticos, reuniões que ninguém questiona, processos herdados. O enquadramento é poderoso porque transfere a responsabilidade pela capacidade de transformação para um ato disciplinar de <em>remoção</em>, não de adição.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">O novo papel de People no Never Normal</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Construir culturas de adaptabilidade, fomentar aprendizado contínuo em escala e desenhar organizações capazes de prosperar em mudança constante. Culturas estáveis e rígidas não sobreviverão; culturas elásticas e curiosas sim.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">Weaponizar a incerteza</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Converter volatilidade em velocidade, complexidade em criatividade e disrupção em reinvenção. Não é resignação nem tentativa de controle — é uma postura ativa de extrair energia do caos.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Instituir um ritual trimestral de "yesterwork cleanup": eliminar ao menos um processo, formulário ou reunião herdada. Substituir parte do planejamento anual por ciclos mais curtos com <em>pivot reviews</em> explícitas. Investir em "aprender a aprender" como competência de liderança, não como benefício de L&D.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p3">
+      <div class="container">
+        <div class="chapter-num">03 · Report Launch</div>
+        <h2>Deloitte's 2026 Global Human Capital Trends</h2>
+        <div class="speaker">Deloitte — "From Tensions to Tipping Points: Choosing the Human Advantage" · 9.000+ respostas de líderes em 89 países</div>
+
+        <h3>Contexto</h3>
+        <p>Depois de anos tratando IA como experimento lateral, as empresas começam a reorganizar profundamente suas operações em torno dela. A Deloitte argumenta que essa virada só gera vantagem competitiva para quem souber transformar "tensões" organizacionais em pontos de inflexão deliberados.</p>
+
+        <p class="pull">7 em cada 10 líderes declaram que sua principal estratégia competitiva para os próximos três anos é ser rápido e ágil.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">O imperativo da velocidade — e o desconforto para People</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>7 em 10 líderes declaram velocidade e agilidade como principal estratégia competitiva. Isso coloca o RH em posição estranha: instado a entregar velocidade, mas frequentemente amarrado a arquiteturas herdadas de cargos, processos e sistemas.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">A compressão da curva S</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>A antiga lógica de crescimento gradual seguida de aceleração e platô já não se aplica. O platô não é zona confortável — é zona de risco imediato. Sucesso depende menos da eficiência operacional tradicional e mais da capacidade de saltar rapidamente para o próximo degrau.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">A tese do Human Advantage</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>À medida que IA commoditiza tarefas, o diferencial humano deixa de estar no que humanos fazem tão bem quanto máquinas e passa a estar no que <em>apenas</em> humanos fazem: julgamento em contextos ambíguos, criatividade enraizada em experiência, julgamento ético e construção de relacionamentos de confiança.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">Tipping Points: tensões que não desaparecem sozinhas</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Estabilidade vs. agilidade, autonomia individual vs. governança coletiva, produtividade imediata vs. aprendizado contínuo. Essas tensões podem se resolver em benefício ou em dano da organização — líderes que tentam ignorá-las acabam empurrados para o lado errado da inflexão.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Transformar "velocidade" de slogan em métrica: time-to-fill de vagas críticas, tempo de reconfiguração de times, tempo entre aprendizado e ação. Identificar quais tensões estão sendo <em>evitadas</em> dentro de People e colocá-las na agenda da liderança. Reforçar, e não cortar, investimentos em pensamento crítico, colaboração e bem-estar.</p>
+          </div>
+        </div>
+
+        <div class="extra">
+          <div class="extra-label">Material complementar</div>
+          <a href="https://www.deloitte.com/us/en/insights/topics/talent/human-capital-trends.html" target="_blank" rel="noopener">
+            Deloitte Global Human Capital Trends — relatório completo
+            <span>deloitte.com/us/en/insights/topics/talent/human-capital-trends.html</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p4">
+      <div class="container">
+        <div class="chapter-num">04 · Microsoft Stage</div>
+        <h2>Becoming a Frontier Firm: Empowering AI Adoption Through Skills</h2>
+        <div class="speaker">Magdy Karam — Chief Learning Officer, Microsoft</div>
+
+        <h3>Contexto</h3>
+        <p>A Microsoft vem empurrando o conceito de <strong>Frontier Firm</strong>: organizações que fundem a ambição humana com agentes de IA para destravar crescimento exponencial. De acordo com a Microsoft, "2025 foi o ano em que a Frontier Firm nasceu" — o momento em que empresas deixaram de experimentar com IA e começaram a se reconstruir em torno dela.</p>
+
+        <p class="pull">77% das empresas planejam contratar profissionais de IA. Mais de 1,3 milhão de novos papéis altamente qualificados entre 2025 e 2027.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">A escala real da mudança de skillset</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>70% dos CEOs acreditam que o skillset que sua força de trabalho precisa vai mudar por conta da IA. Novos papéis em ascensão: AI Product Manager, AI Ethics Officer, Industry & Solutions Architect, Prompt Engineer, Responsible & Secure AI Specialist. O mapa de cargos tradicional já não descreve a empresa real.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">O Frontier Success Framework: Enrich, Reshape, Reimagine, Build</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Enrich:</strong> dar a todos as ferramentas para fazer seu trabalho melhor.</p>
+            <p><strong>Reshape & Reimagine:</strong> reinventar a relação com clientes e redesenhar processos ponta a ponta com lógica AI-first.</p>
+            <p><strong>Build:</strong> construir novos produtos e serviços sobre base agentic.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">As quatro camadas de skill-building em IA</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Liderança:</strong> habilitar C-suite e CHROs para dirigir a estratégia.</p>
+            <p><strong>Negócio:</strong> empoderar profissionais de marketing, vendas, operações, jurídico e RH para aplicar IA.</p>
+            <p><strong>Tecnologia:</strong> equipar profissionais para deployar IA e agentes de propósito específico.</p>
+            <p><strong>Construção:</strong> desenvolvedores, arquitetos e DevOps capazes de construir agentes e apps AI-powered.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">Responsible AI como habilidade transversal</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Ser Frontier não é só adotar ferramentas — é mudar a postura do funcionário de consumidor passivo de produtividade para co-designer de workflows e agentes. Isso exige Responsible AI como habilidade transversal, não como módulo de compliance isolado.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Mapear papéis críticos contra as quatro camadas de skills — substituindo trilhas genéricas por trilhas <em>por papel</em>. Institucionalizar Responsible AI como requisito para todos, especialmente em jurídico, financeiro e RH. Criar pelo menos um experimento interno onde funcionários construam um agente simples.</p>
+          </div>
+        </div>
+
+        <div class="extra">
+          <div class="extra-label">Material complementar</div>
+          <a href="https://www.microsoft.com/en-us/ai/ai-skills-navigator" target="_blank" rel="noopener">
+            Microsoft AI Skills Navigator — hub gratuito de AI Learning
+            <span>microsoft.com/en-us/ai/ai-skills-navigator</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p5">
+      <div class="container">
+        <div class="chapter-num">05 · Compensation Track</div>
+        <h2>Compensation: From Spreadsheet Operator to Strategic Advisor</h2>
+        <div class="speaker">Nadia Alaee — Senior Director, HR Business Partner, People Programs & Strategy, Deel</div>
+
+        <h3>Contexto</h3>
+        <p>Compensação deixou de ser função de back-office. Em scale-ups que competem globalmente por talento e operam com múltiplos centros de custo, comp é hoje uma das alavancas estratégicas mais poderosas. Nadia usou a experiência da Deel (3.000+ colaboradores em 100+ países) para mostrar como o profissional de comp precisa sair do "spreadsheet operator" para se reposicionar como "strategic advisor" do C-level.</p>
+
+        <p class="pull">Toda conversa sobre comp é, na verdade, uma conversa sobre decisão de investimento.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">Comp precisa dominar a história financeira da empresa</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Não basta saber benchmarks salariais. O líder de comp precisa saber como a empresa ganha dinheiro, margens, CAC, LTV, gross margin, fully loaded cost por empregado (salário, bônus, equity, benefits, taxes, equipamento, overhead). Sem essa linguagem, as recomendações não sobrevivem às discussões executivas.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">Market intelligence global como variável de planejamento</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Olhar para migração de talento, tendências de outsourcing e shifts econômicos — não apenas tabelas salariais congeladas. Especialmente crítico para empresas que contratam em múltiplos países com pressões regulatórias distintas.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">Libertar comp do operacional</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Eliminar a dependência de planilhas isoladas e avançar para ferramentas integradas que libertem o líder de comp e lhe dêem tempo para análise verdadeira. Comp se torna estratégico quando para de ser uma olimpíada de consolidação manual.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">Parceria direta com Finanças</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>O líder de comp moderno senta nas mesmas reuniões de finanças, fala a mesma linguagem e assume responsabilidade compartilhada por resultados — não apenas entrega relatórios. Parceiro em headcount planning, definição de margens e cenários de crescimento.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">Transparência como mecanismo de controle distribuído</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Desenhar estruturas de comp transparentes e escaláveis que empoderem managers a tomarem decisões justas e reduzam a percepção de "caixa-preta". Transparência não é apenas tendência de employer brand — é mecanismo que libera capacidade do time de People.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Investir em alfabetização financeira do time de People como <em>pré-requisito</em> para credibilidade junto ao CFO. Mapear fully loaded cost por colaborador por área. Construir um painel único (com Finanças) que combine comp, headcount, margem por área e metas de crescimento. Adotar frameworks transparentes de banding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p6">
+      <div class="container">
+        <div class="chapter-num">06 · UNLEASH × Wharton Keynote</div>
+        <h2>The Age of Real Work: When AI Becomes Your Colleague</h2>
+        <div class="speaker">Ethan Mollick — Associate Professor, The Wharton School · Autor de "Co-Intelligence" e da newsletter One Useful Thing</div>
+
+        <h3>Contexto</h3>
+        <p>Entramos numa nova fase da relação humano-IA: modelos não são mais demos, nem assistentes de conveniência, mas colegas de trabalho economicamente relevantes, capazes de conduzir pesquisa, desenhar produtos e executar tarefas multi-passo. O que define o nosso tempo, segundo Mollick, não é o que a IA pode fazer, mas <em>por que</em> nós escolhemos deixá-la fazer — e em quais condições.</p>
+
+        <p class="pull">A próxima fronteira não é produtividade — é discernimento.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">Is it the Outcome? Is it the Process?</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Ao decidir onde usar IA, pare de olhar apenas para o resultado. Algumas tarefas são sobre <em>output</em> — relatórios de status, resumos, consolidações — e automação é a resposta racional. Outras têm valor no <em>processo</em>: é onde o aprendizado, o insight estratégico e a formação de julgamento acontecem. Automatizar esses processos otimiza eficiência, mas destrói a musculatura cognitiva das equipes.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">Radical Experiments</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Criar espaços ousados com regras aparentemente provocadoras para forçar o encontro entre IA e trabalho real. Exemplos de engenharia: "código não deve ser escrito por humanos"; "código não deve ser revisado por humanos"; "se um engenheiro não gasta pelo menos US$1.000 em tokens por dia, sua software factory tem margem enorme". As regras extremas expõem quais partes do trabalho realmente dependem de humanos.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">A estrutura tripartite do "Lab"</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Um time pequeno com três funções: (1) <strong>Release from the crowd</strong> — soluções crowdsourced, protótipos rápidos, deploy acelerado; (2) <strong>Build AI benchmarks</strong> — tarefas internas do mundo real, medição de performance; (3) <strong>Build for the future</strong> — desafio explícito dos limites, protótipos provocativos.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">O ROI já não é o ponto</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Três quartos das empresas reportam retorno positivo sobre investimentos em IA. O ROI já não é teórico. A pergunta relevante passou a ser: o que fazer com o tempo liberado, com a capacidade extra, com os novos padrões de qualidade que a IA viabiliza?</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">O maior risco não é desemprego — é perda de propósito</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Um mundo onde organizações se afogam em ruído gerado por IA em vez de se elevarem por meio de criatividade humana, julgamento e sentido. O futuro do trabalho será moldado não pela velocidade da IA, mas pela sabedoria com que líderes decidirem onde direcioná-la.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Aplicar "Is it the Outcome or the Process?" a todos os processos de People — recrutamento, onboarding, desenvolvimento, performance — decidindo conscientemente onde o valor está no resultado (automatize) e onde está no caminho (preserve). Montar um "mini-Lab" de People com 2-3 profissionais. Elevar <em>discernimento</em> a competência explícita em critérios de promoção e sucessão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p7">
+      <div class="container">
+        <div class="chapter-num">07 · Landmark Keynote</div>
+        <h2>The Disruption Never Stops: How AI is Radically Transforming HR</h2>
+        <div class="speaker">Josh Bersin — Global Industry Analyst, fundador e CEO da The Josh Bersin Company</div>
+
+        <h3>Contexto</h3>
+        <p>Ninguém tem mais autoridade do que Bersin para mapear como a tecnologia está reformatando a função de RH. Seu keynote apresentou "the largest HR transformation in decades": não um ajuste, não uma tendência, mas uma reescrita integral do stack tecnológico, dos modelos operacionais e do papel do próprio RH. Estamos vivendo um "generation reset" em como contratamos, gerenciamos, recompensamos e desenvolvemos talento.</p>
+
+        <p class="pull">Times de recrutamento, L&D, employee support, HRBP e HR analytics caindo de 30% a 90% — enquanto a capacidade de entrega sobe.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">Superworker e "Incredible Shrinking Companies"</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Superworker:</strong> colaborador empoderado e apoiado por IA, capaz de elevar drasticamente seu valor e output ao integrar sistemas de IA ao fluxo de trabalho. Empresas superworker estão sendo reorganizadas em torno de "Incredible Shrinking Companies" — não porque se demite, mas porque se automatiza trabalho repetitivo e se realoca pessoas para onde importa.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">Os 4 estágios da reinvenção do trabalho</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Stage 1:</strong> tornar trabalhadores atuais mais eficientes (10–30% de melhoria).</p>
+            <p><strong>Stage 2:</strong> redesenhar jobs e remover etapas desnecessárias (30–50%).</p>
+            <p><strong>Stage 3:</strong> reengenheirar o trabalho com agentes multifuncionais (50–100%).</p>
+            <p><strong>Stage 4:</strong> agentes conduzem o trabalho enquanto humanos os gerenciam.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">Onde os agentes vivem dentro do RH</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Uma Orchestration Layer e uma Superagent Layer atravessando talent acquisition, analytics, talent management, people operations e tax & payroll. Lista específica: Job Description Agent, Sourcing Agent, Interview Agent, Onboarding Agent, Feedback Agent, Employee Retention Agent, Digital Manager Agent, Employee Productivity Agent, Knowledge Agent, Global Payroll Agent, Tax & Compliance Agents. O futuro do RH se parece com uma "orquestra de agentes".</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">A evolução do Skills-Based HR</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>De competency modeling ao skills-based learning (LXP), depois skills-based sourcing, depois plataformas corporativas. A queda de empolgação — quando a complexidade das taxonomias assusta — dá lugar a um retorno maduro: skills para workforce planning, skills para o "work of AI", skills para desenhar pathways de carreira. Skills deixam de ser "banco de dados" para se tornarem <em>linguagem operacional</em>.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">A genealogia da seleção inteligente</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Das ATS Scoring By NLP (2000–2010), passando pela Sourcing Talent Intelligence (2010–2025), pelo AI Interviewer/Process Automation (2025–hoje), até o Next-Gen AI Job Fit, onde agentes avaliam candidatos em múltiplas dimensões e substituem completamente a lógica de triagem por palavras-chave.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Mapear quais processos de People estão em Stage 1 e quais já podem ser empurrados para Stage 2 ou 3. Iniciar piloto sério de agentes em TA (sourcing, screening, JD) e employee support com métricas claras. Revisitar o modelo organizacional de People à luz do <em>Incredible Shrinking Company</em> — não para demitir, mas para deslocar tempo de tarefas mecânicas para trabalho de alto valor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p8">
+      <div class="container">
+        <div class="chapter-num">08 · Microsoft Case Study</div>
+        <h2>Future Unbound: Frontier Functions for Human + Agent Impact</h2>
+        <div class="speaker">Microsoft — Continuação operacional do discurso de Frontier Firm, em formato de case interno</div>
+
+        <h3>Contexto</h3>
+        <p>Se a Palestra 4 mostrou a moldura estratégica, essa sessão foi sobre prática. A Microsoft usou seus próprios workflows — áreas financeiras, jurídicas, de stock & equity e de procurement — como banco de ensaio para demonstrar como humanos e agentes colaboram no dia-a-dia.</p>
+
+        <p class="pull">No case de Procurement: redução de ~40% em curiosity discovery, 30% em documentação, ramp-up caindo para 3+ meses, 0% de vacâncias regionais.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">Três caminhos paralelos para acelerar a transformação</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Accelerate personas:</strong> escolher papéis específicos e otimizar fortemente o uso de IA neles, em vez de tentar "boil the ocean".</p>
+            <p><strong>Reinvent workflows:</strong> habilitar novos processos humano-agente, redesenhando fluxos existentes.</p>
+            <p><strong>Cultivate AI-first incubation:</strong> criar espaços onde novos modos de trabalho AI-first possam ser desenhados do zero.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">Case: Global Stock & Equity Team</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>O desafio: experts sobrecarregados, reconciliação manual entre sistemas, alto volume de perguntas repetidas. A solução: uma "camp AI" week-long immersion, criação de agentes em Copilot (Analista, Pesquisador, Finance Agents), aceleração do aprendizado coletivo. Resultado: redução em reconciliação manual, experts virando "AI-first", movimento para gestão proativa antecipando problemas.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">Case: Workflow reinvention em Procurement</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Redução de ~40% em "curiosity discovery", 30% em documentação, tempo de ramp-up caindo para 3+ meses, 0% de vacâncias regionais. O ponto não é o número isolado — é o fato de que o orquestrador captura em nuvem o conhecimento que antes ficava amarrado à cabeça de cada expert.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">Novos skills e novos papéis</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Novos skills:</strong> system design thinking, prompt engineering, orchestration tooling, dynamic documentation & content design, continuous evaluation & feedback systems, cross-functional collaboration.</p>
+            <p><strong>Novos papéis:</strong> Support Systems Architect, AI Feedback Designer, Automation Designer, Knowledge Experience Designer, Support Product Integrator, Classifier QA Analyst.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">Framework de medição multi-nível</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Input:</strong> como a IA está sendo aplicada, adotada e integrada.</p>
+            <p><strong>Throughput:</strong> produtividade e performance emergindo do uso.</p>
+            <p><strong>Output:</strong> evidência de output sendo gerada e consumida.</p>
+            <p><strong>Business Outcome:</strong> impacto em receita, time-to-value, NPS.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Criar as três trilhas (personas, workflows, incubação AI-first). Introduzir simbolicamente novos papéis em job architecture, mesmo que inicialmente como responsabilidades acumuladas. Adotar framework de medição <em>multi-nível</em> em vez de declarar sucesso só com adoção. Investir em documentação dinâmica.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="p9">
+      <div class="container">
+        <div class="chapter-num">09 · Talent Acquisition Track</div>
+        <h2>Hold, Hire or Restructure? TA na Era da IA</h2>
+        <div class="speaker">Brandon Welch — Senior Director of Talent Acquisition, BambooHR · Ex-Netflix</div>
+
+        <h3>Contexto</h3>
+        <p>O mercado está em estado curioso: hiring rates desaceleraram fortemente em relação ao pico pós-pandemia, mas não desabaram. E a pressão por eficiência via IA está forçando revisões simultâneas das pirâmides organizacionais. A pergunta: diante desse cenário, o líder de TA deveria "segurar", contratar ou reestruturar? E como decidir de forma disciplinada?</p>
+
+        <p class="pull">Hiring slowed, not stopped. O mercado não congelou — ele se tornou mais exigente, mais seletivo e mais internamente móvel.</p>
+
+        <h3>Principais insights</h3>
+
+        <details class="accordion">
+          <summary><span class="acc-num">01</span><span class="acc-title">O diagnóstico do mercado</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Hiring rates caindo ~35% em 2-3 anos. Volume de applicants subindo 100%+ vs. 2021. Job postings voltando a subir vs. 2024. Internal mobility 2-4% acima de 2021 (sticky turnover). Offer acceptance estável em 70-75%.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">02</span><span class="acc-title">O framework 2×2: Demand Clarity × Capacity Confidence</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p>Duas dimensões: <strong>Demand Clarity</strong> (o quão claro é o que se precisa) e <strong>Capacity Confidence</strong> (o quão confiante se está na capacidade existente). Quatro quadrantes: Hire, Hold, Restructure, e uma segunda face de Restructure. A elegância do framework é transformar uma pergunta binária em quatro ações distintas, cada uma com playbook próprio.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">03</span><span class="acc-title">O AI Fit Test: três perguntas</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>1.</strong> Se é repetitiva → automatize.</p>
+            <p><strong>2.</strong> Se é criativa → aumente (augment) com IA.</p>
+            <p><strong>3.</strong> Se é emocional ou ética → mantenha humana.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">04</span><span class="acc-title">O plano de 90 dias</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Dias 0-30:</strong> identificar 2-3 workflows com output mensurável.</p>
+            <p><strong>Dias 31-60:</strong> pilotar e medir produtividade e qualidade.</p>
+            <p><strong>Dias 61-90:</strong> atualizar perfis de cargos, plano de contratação e upskilling interno.</p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary><span class="acc-num">05</span><span class="acc-title">Os três movimentos: Hold, Hire, Restructure</span><span class="acc-icon">+</span></summary>
+          <div class="acc-body">
+            <p><strong>Hold:</strong> proteger talento crítico, backfill seletivo, investir em produtividade, oportunidades para HiPos, inventário de skills.</p>
+            <p><strong>Hire:</strong> tight market dynamics, interview intelligence com IA, employer brand reforçado — contratar com precisão cirúrgica.</p>
+            <p><strong>Restructure:</strong> redesign de trabalho e papéis, mobility e redeploy internos, AI augmentation, targeted hires pontuais. "Restructure" nunca é apenas demissão — é engenharia combinada.</p>
+          </div>
+        </details>
+
+        <div class="callout">
+          <div class="callout-inner">
+            <div class="callout-label">Implicações práticas</div>
+            <p>Aplicar a matriz 2×2 a <em>cada</em> requisição de headcount — forçando líderes solicitantes a explicitar Demand Clarity e Capacity Confidence antes da conversa de orçamento. Rodar o "AI Fit Test" sobre processos repetitivos de People. Adotar o "90-day AI plan" como formato-padrão. Integrar Hold, Hire e Restructure como <em>três conversas diferentes</em> com a liderança.</p>
+          </div>
+        </div>
+
+        <div class="extra">
+          <div class="extra-label">Material complementar</div>
+          <a href="https://www.bamboohr.com/resources/assets/ebooks/talent-acquisition-guide.pdf?utm_campaign=SHRM-DG-QR+Code+Definitive+Guide+Talent+Acquisition-20250918&utm_medium=paid-media&utm_source=live-webinar&utm_content=guide+talent&utm_term=hiring" target="_blank" rel="noopener">
+            BambooHR — The Definitive Guide to Talent Acquisition (PDF)
+            <span>bamboohr.com/resources/assets/ebooks/talent-acquisition-guide.pdf</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p class="footer-accent">O evento não foi sobre tecnologia.<br>Foi sobre <em>liderança</em>.</p>
+        <p>Síntese editorial por <strong style="color: rgba(255,255,255,0.85);">Letícia Pivoto</strong></p>
+        <p>People Manager · Março de 2026</p>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('section.chapter, section.hero');
+  const navLinks = document.querySelectorAll('nav a');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
